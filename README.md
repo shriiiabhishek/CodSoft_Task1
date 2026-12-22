@@ -135,4 +135,4 @@ GitHub: https://github.com/shriiiabhishek
 
 ---
 
-*Developed as part of the CodSoft Machine Learning Internship – Task 1.*#
+*Developed as part of the CodSoft Machine Learning Internship – Task 1.*
