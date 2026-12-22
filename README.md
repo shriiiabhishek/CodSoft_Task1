@@ -1,18 +1,18 @@
-🎬 Movie Genre Classification Using Machine Learning
+# 🎬 Movie Genre Classification Using Machine Learning
 
-CodSoft Machine Learning Internship – Task 1
+### CodSoft Machine Learning Internship – Task 1
 
 A Machine Learning project that predicts the genre of a movie based on its plot description. The project uses text preprocessing and Natural Language Processing (NLP) techniques to convert movie descriptions into numerical features and classify them into suitable genres.
 
-📌 Project Overview
+## 📌 Project Overview
 
 Movies belong to different genres such as Drama, Comedy, Thriller, Romance, Action, and more.
 
 In this project, a machine learning model learns patterns from movie plot descriptions and uses those patterns to predict the possible genre of a movie.
 
-Objective: Build a text classification system that can identify movie genres from textual descriptions.
+**Objective:** Build a text classification system that can identify movie genres from textual descriptions.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - Jupyter Notebook
@@ -24,8 +24,9 @@ Objective: Build a text classification system that can identify movie genres fro
 - Matplotlib
 - Seaborn
 
-📂 Project Structure
+## 📂 Project Structure
 
+```text
 CodSoft_Task1/
 │
 ├── train_data.txt
@@ -36,21 +37,25 @@ CodSoft_Task1/
 ├── movie_genre_classification.ipynb
 ├── model.pkl
 ├── vectorizer.pkl
+│
+├── requirements.txt
 └── README.md
+```
 
-Note: Keep only the files that actually exist in your project folder. The notebook and saved model filenames should match your actual files.
+*Note: Keep only the files that actually exist in your project folder. The notebook and saved model filenames should match your actual files.*
 
-📊 Dataset Description
+## 📊 Dataset Description
 
 The project uses the movie genre classification dataset containing movie information and plot descriptions.
 
-Dataset File| Purpose
-"train_data.txt"| Training data for the model
-"test_data.txt"| Data used for prediction
-"test_data_solution.txt"| Actual labels for test evaluation
-"description.txt"| Dataset information
+| Dataset File | Purpose |
+|---|---|
+| `train_data.txt` | Training data for the model |
+| `test_data.txt` | Data used for prediction |
+| `test_data_solution.txt` | Actual labels for test evaluation |
+| `description.txt` | Dataset information |
 
-⚙️ Project Workflow
+## ⚙️ Project Workflow
 
 1. Import the required Python libraries.
 2. Load the training and testing datasets.
@@ -63,7 +68,7 @@ Dataset File| Purpose
 9. Evaluate model performance using suitable classification metrics.
 10. Predict movie genres from descriptions.
 
-🧠 Machine Learning Concepts
+## 🧠 Machine Learning Concepts
 
 - Text Preprocessing
 - Natural Language Processing
@@ -72,7 +77,7 @@ Dataset File| Purpose
 - Model Training and Evaluation
 - Genre Prediction
 
-📈 Model Evaluation
+## 📈 Model Evaluation
 
 Model performance can be evaluated using:
 
@@ -85,25 +90,31 @@ Model performance can be evaluated using:
 
 Actual evaluation results should be added after running the notebook.
 
-▶️ How to Run the Project
+## ▶️ How to Run the Project
 
-Step 1: Clone the repository.
+**Step 1:** Clone the repository.
 
+```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
+```
 
-Step 2: Open the project folder in VS Code.
+**Step 2:** Open the project folder in VS Code.
 
-Step 3: Install the required libraries.
+**Step 3:** Install the required libraries.
 
+```bash
 pip install -r requirements.txt
+```
 
-Step 4: Open Jupyter Notebook.
+**Step 4:** Open Jupyter Notebook.
 
+```bash
 jupyter notebook
+```
 
-Step 5: Open the movie genre classification notebook and run the cells in sequence.
+**Step 5:** Open the movie genre classification notebook and run the cells in sequence.
 
-🎯 Learning Outcomes
+## 🎯 Learning Outcomes
 
 Through this project, I explored:
 
@@ -113,9 +124,9 @@ Through this project, I explored:
 - Training and evaluating classification models.
 - Understanding the practical workflow of a machine learning project.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Abhishek Shrivastava
+**Abhishek Shrivastava**
 
 B.Tech – Computer Science and Engineering
 AKS University, Satna, Madhya Pradesh
@@ -124,4 +135,4 @@ GitHub: https://github.com/shriiiabhishek
 
 ---
 
-Developed as part of the CodSoft Machine Learning Internship – Task 1.
+*Developed as part of the CodSoft Machine Learning Internship – Task 1.*#
